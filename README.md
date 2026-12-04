@@ -1,3 +1,5 @@
+![Waraku Chise (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Waraku Chise (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
